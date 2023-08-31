@@ -4,9 +4,8 @@ The project is focus on write a kernel driver for beaglegone black dev board. af
 # Target Build System
 Temp target build system is buildroot but I doubt that Beaglebone has already setup the stable system add a kernel module does not require recompile a whole system to it.
 # Hardware Platform
-Beaglebone black rev3
-
-Beaglebone black rev4
+- Beaglebone black rev3
+- Beaglebone black rev4
 # Open Source Projects Used
 N\A
 # Previously Discussed Content
@@ -16,13 +15,11 @@ N\A
 # Shared Material
 N\A
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [env]
+Buildroot or Yocto Repository will be hosted at /env/buildroot
 
-ApplicationX code will be hosted in in a repository at [code]
+ApplicationX code will be hosted in in a repository at /code
 
-We request X additional repositories for application Y and Z.
 
 
 ## Team project members:
