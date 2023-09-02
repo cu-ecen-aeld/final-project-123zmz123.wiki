@@ -13,7 +13,7 @@ N\A
 # New Content
 N\A
 # Shared Material
-N\A
+[greate tutorial for kernerl driver as ref](https://github.com/Johannes4Linux/Linux_Driver_Tutorial)
 # Source Code Organization
 
 Buildroot or Yocto Repository will be hosted at /env/buildroot
