@@ -15,4 +15,14 @@
 > cd /media/zmz/rootfs
 > cp -a * /media /media/zmz/ROOTFS
 
- 
+# Start BeagleBone
+- Setup debug serial port 
+- Insert SD card into BeagleBone Black
+- Poweroff
+- Press S2 Button
+- PowerOn
+- After 5 seconds release S2 Button
+We can see the beaglebone start properly
+![image](https://github.com/cu-ecen-aeld/final-project-123zmz123/assets/16858675/f34175ba-2907-4f1c-8a5d-0b687d167bb2)
+![image](https://github.com/cu-ecen-aeld/final-project-123zmz123/assets/16858675/f5887868-9a76-4d70-86c9-564b21b52adb)
+
