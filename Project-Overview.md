@@ -2,6 +2,7 @@
 The project is focus on write a kernel driver for beaglegone black dev board. after finish the first 2 courses on linux kernel programming series I decide try to write a actual driver on embedded system.
 
 # Target Build System
+https://github.com/cu-ecen-aeld/final-project-123zmz123/wiki/project_wiki#update-the-beaglebone-kernel-to-sd-card
 Temp target build system is buildroot but I doubt that Beaglebone has already setup the stable system add a kernel module does not require recompile a whole system to it.
 # Hardware Platform
 - Beaglebone black rev3
