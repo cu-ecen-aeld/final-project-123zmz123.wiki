@@ -17,7 +17,7 @@ N\A
 [greate tutorial for kernerl driver as ref](https://github.com/Johannes4Linux/Linux_Driver_Tutorial)
 # Source Code Organization
 
-Buildroot Repository will be hosted at /env/buildroot
+kernel Repository will be hosted at /env/linux
 
 Driver code will be hosted  at /code/ldd
 Application code will be hosted at /code/app
