@@ -26,3 +26,16 @@ We can see the beaglebone start properly
 ![image](https://github.com/cu-ecen-aeld/final-project-123zmz123/assets/16858675/f34175ba-2907-4f1c-8a5d-0b687d167bb2)
 ![image](https://github.com/cu-ecen-aeld/final-project-123zmz123/assets/16858675/f5887868-9a76-4d70-86c9-564b21b52adb)
 
+# update the beaglebone kernel to SD card
+- download the linux code from beaglebone foundation
+- git checkout 4.19.94-ti-r42
+- make ARCH=arm distclean
+- make ARCH=arm bb.org_defconfig
+- make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- uImage dtbs LOADADDR=0x80008000 -j10
+- make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-  modules  -j10
+- sudo make ARCH=arm  modules_install
+- mv /media/zmz/BOOT/uImage /media/zmz/BOOT/uImage.bk
+- cp ./arch/arm/boot/uImage /media/zmz/BOOT
+- sudo cp -a /lib/modules/4.19.94 /media/zmz/ROOTFS/lib/modules
+
+Then insert SD card back to board and start the board again
