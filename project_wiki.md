@@ -39,3 +39,16 @@ We can see the beaglebone start properly
 - sudo cp -a /lib/modules/4.19.94 /media/zmz/ROOTFS/lib/modules
 
 Then insert SD card back to board and start the board again
+
+# Compile driver moudle and test on BBB board
+- write the code hellom.c
+- edit the Makefile
+- make
+- scp hello.ko debian@192.168.7.2:/home/debian/drivers
+- ssh debian@192.168.7.2
+on BBB
+sudo insmod hellom.ko
+sudo rmmod hellom.ko
+demsg | tail
+![image](https://github.com/cu-ecen-aeld/final-project-123zmz123/assets/16858675/51cb257c-9d4a-43e4-94e5-3563ccf7f795)
+
