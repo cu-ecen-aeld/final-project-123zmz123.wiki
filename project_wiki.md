@@ -40,7 +40,7 @@ We can see the beaglebone start properly
 
 Then insert SD card back to board and start the board again
 
-# Compile driver moudle and test on BBB board
+# Compile driver module and test on BBB board
 - write the code hellom.c
 - edit the Makefile
 - make
