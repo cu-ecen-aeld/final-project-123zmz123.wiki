@@ -57,4 +57,4 @@ demsg | tail
 - git checkout v2019.04
 - make ARCH=arm am335x_evm_defconfig
 - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j10
-after compile we need copy the generated file u-boot.img and MLO to sd card boot partition
+- after compile we need copy the generated file u-boot.img and MLO to sd card boot partition
