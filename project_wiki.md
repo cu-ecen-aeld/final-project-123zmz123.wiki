@@ -52,3 +52,9 @@ sudo rmmod hellom.ko
 demsg | tail
 ![image](https://github.com/cu-ecen-aeld/final-project-123zmz123/assets/16858675/51cb257c-9d4a-43e4-94e5-3563ccf7f795)
 
+# Update u-boot version for overlay feature
+- git clone https://source.denx.de/u-boot/u-boot.git
+- git checkout v2019.04
+- make ARCH=arm am335x_evm_defconfig
+- make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j10
+after compile we need copy the generated file u-boot.img and MLO to sd card boot partition
