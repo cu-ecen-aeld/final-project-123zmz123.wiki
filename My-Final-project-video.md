@@ -10,7 +10,7 @@ the video demonstrate:
 - my first LCD hardware were not working it waste me a lot of time try to figure out why , after couple of days I decide order from another vender
 - my beaglebone with PC connection were very weak and then I need to change kernel version
 - write call can not be stoped then I found I need return the write count number corretly.
-- LCD connection were kind of mess be patient.
+- LCD wire connection were kind of mess you must be patient and focus!
 
 # Lesson learn
 - read api document carefully
