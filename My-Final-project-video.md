@@ -1,0 +1,21 @@
+# Overview
+I start the project from beginning to end
+
+# Outline
+the video demonstrate:
+- write syscall were excuted successfully
+- the driver can respond correctly and the content were showed up on the lcd screen
+
+# Chanllenges
+- my first LCD hardware were not working it waste me a lot of time try to figure out why , after couple of days I decide order from another vender
+- my beaglebone with PC connection were very weak and then I need to change kernel version
+- write call can not be stoped then I found I need return the write count number corretly.
+- LCD connection were kind of mess be patient.
+
+# Lesson learn
+- read api document carefully
+- find a good vender
+- find a stable and well supported kernel version！
+
+
+ 
