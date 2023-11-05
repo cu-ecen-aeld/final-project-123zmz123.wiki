@@ -1,5 +1,5 @@
 # Overview
-I start the project from beginning to end
+I start the project from beginning to end, the video were show that I made a real lcd driver that can be successfully used by cumstomer and control the lcd 1602A. when I send a content to the lcd 1602 device file it can display the sent content on lcd device.
 
 # Outline
 [my lcd driver demo](https://1drv.ms/v/s!AtqG5TcmjiwmiI1JTHNL-jD59Yg5xA?e=jOkJqe)
