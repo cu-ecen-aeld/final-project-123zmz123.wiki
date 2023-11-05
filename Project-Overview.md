@@ -1,5 +1,6 @@
 # Overview
-The project is focus on write a kernel driver for beaglegone black dev board. after finish the first 2 courses on linux kernel programming series I decide try to write a actual driver on embedded system.
+The project is focus on write a kernel driver for beaglegone black dev board. after finish the first 2 courses on linux kernel programming series I decide try to write a actual lcd driver on embedded system.
+we use gpio subsytem in linux kernel and connect lcd device to my beaglebone board to drive it properly.
 
 # Target Build System
 https://github.com/cu-ecen-aeld/final-project-123zmz123/wiki/project_wiki#update-the-beaglebone-kernel-to-sd-card
